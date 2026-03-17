@@ -1,0 +1,1 @@
+{"_events":{},"_eventsCount":0,"classifier":{"classFeatures":{"greeting":{"0":2,"1":2}},"classTotals":{"greeting":2},"totalExamples":2,"smoothing":1},"docs":[{"label":"greeting","text":["hello","world"]}],"features":{"hello":1,"world":1},"stemmer":{},"lastAdded":1}

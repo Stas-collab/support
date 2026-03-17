@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Support Ticket Classifier</title>
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Chart.js через CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <h1>Support Ticket Classifier</h1>
+        <p>Класифікація звернень: технічне / фінансове / інформаційне</p>
+      </header>
+
+      <main>
+        <section class="input-section">
+          <label for="ticketText">Введіть текст звернення:</label>
+          <textarea
+            id="ticketText"
+            rows="6"
+            placeholder="Type your support ticket here..."
+          ></textarea>
+          <div id="errorMessage" class="error-message"></div>
+          <div class="buttons">
+            <button id="classifyBtn">Класифікувати</button>
+            <button id="trainBtn">Навчити модель</button>
+            <button id="saveReportBtn">Зберегти звіт у .txt</button>
+          </div>
+        </section>
+
+        <section class="result-section">
+          <h2>Результат класифікації</h2>
+          <p><strong>Категорія:</strong> <span id="resultCategory">—</span></p>
+          <p>
+            <strong>Впевненість:</strong> <span id="resultConfidence">—</span>
+          </p>
+          <p>
+            <strong>Точність моделі:</strong> <span id="modelAccuracy">—</span>
+          </p>
+        </section>
+
+        <section class="chart-section">
+          <h2>Confusion Matrix</h2>
+          <canvas id="confusionChart" width="400" height="300"></canvas>
+        </section>
+      </main>
+    </div>
+
+    <script src="renderer.js"></script>
+  </body>
+</html>

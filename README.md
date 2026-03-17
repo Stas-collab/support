@@ -10,7 +10,7 @@ Desktop-додаток на базі **Electron + Node.js** для класиф�
 
 - **Electron** — desktop GUI
 - **Node.js**
-- **natural** — TF-IDF
+- **node-nlp** — TF-IDF
 - **ml-classify-text** — класифікатор тексту
 - **Chart.js** — візуалізація confusion matrix
 - **winston** — логування у `app.log`

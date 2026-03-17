@@ -1,0 +1,228 @@
+[2026-03-17T18:13:05.542Z] [info] App is ready
+[2026-03-17T18:13:05.723Z] [info] Main window created
+[2026-03-17T18:13:06.083Z] [info] IPC get-config called
+[2026-03-17T18:13:06.084Z] [info] IPC get-confusion-matrix called
+[2026-03-17T18:13:21.739Z] [info] IPC train-model called
+[2026-03-17T18:13:21.770Z] [info] Training started
+[2026-03-17T18:13:21.824Z] [info] Training finished: {"accuracy":0.9689655172413794,"modelPath":"C:\\Users\\acer\\Documents\\Класифікація звернень\\src\\model\\model.json"}
+[2026-03-17T18:13:21.826Z] [info] Model saved
+[2026-03-17T18:13:23.147Z] [info] IPC get-confusion-matrix called
+[2026-03-17T18:13:32.411Z] [info] All windows closed, quitting app
+[2026-03-17T18:15:44.257Z] [info] App is ready
+[2026-03-17T18:15:44.411Z] [info] Main window created
+[2026-03-17T18:15:44.717Z] [info] IPC get-config called
+[2026-03-17T18:15:44.719Z] [info] IPC get-confusion-matrix called
+[2026-03-17T18:15:59.500Z] [info] All windows closed, quitting app
+[2026-03-17T18:17:57.272Z] [info] App is ready
+[2026-03-17T18:17:57.431Z] [info] Main window created
+[2026-03-17T18:17:57.651Z] [info] IPC get-config called
+[2026-03-17T18:17:57.695Z] [info] IPC get-confusion-matrix called
+[2026-03-17T18:24:10.722Z] [info] App is ready
+[2026-03-17T18:24:10.919Z] [info] Main window created
+[2026-03-17T18:24:11.156Z] [info] IPC get-config called
+[2026-03-17T18:24:11.162Z] [info] IPC get-confusion-matrix called
+[2026-03-17T18:24:11.167Z] [error] get-confusion-matrix error: SyntaxError: Unexpected end of JSON input
+    at JSON.parse (<anonymous>)
+    at C:\Users\acer\Documents\Класифікація звернень\main.js:102:28
+    at Session.<anonymous> (node:electron/js2c/browser_init:2:116807)
+    at Session.emit (node:events:508:28)
+[2026-03-17T18:33:13.003Z] [info] App is ready
+[2026-03-17T18:33:13.187Z] [info] Main window created
+[2026-03-17T18:33:13.486Z] [info] IPC get-config called
+[2026-03-17T18:33:13.488Z] [info] IPC get-confusion-matrix called
+[2026-03-17T18:33:13.491Z] [error] get-confusion-matrix error: SyntaxError: Unexpected end of JSON input
+    at JSON.parse (<anonymous>)
+    at C:\Users\acer\Documents\Класифікація звернень\main.js:102:28
+    at Session.<anonymous> (node:electron/js2c/browser_init:2:116807)
+    at Session.emit (node:events:508:28)
+[2026-03-17T18:33:34.595Z] [info] IPC classify-text called with text length: 18
+[2026-03-17T18:33:39.270Z] [info] IPC train-model called
+[2026-03-17T18:33:39.272Z] [info] Training started
+[2026-03-17T18:33:39.320Z] [error] TypeError: classifier.toJson is not a function
+    at trainModel (C:\Users\acer\Documents\Класифікація звернень\src\model\train.js:63:33)
+    at C:\Users\acer\Documents\Класифікація звернень\main.js:83:31
+    at Session.<anonymous> (node:electron/js2c/browser_init:2:116807)
+    at Session.emit (node:events:508:28)
+[2026-03-17T18:33:39.322Z] [error] train-model error: TypeError: classifier.toJson is not a function
+    at trainModel (C:\Users\acer\Documents\Класифікація звернень\src\model\train.js:63:33)
+    at C:\Users\acer\Documents\Класифікація звернень\main.js:83:31
+    at Session.<anonymous> (node:electron/js2c/browser_init:2:116807)
+    at Session.emit (node:events:508:28)
+[2026-03-17T18:33:46.027Z] [info] IPC classify-text called with text length: 18
+[2026-03-17T18:34:45.972Z] [info] All windows closed, quitting app
+[2026-03-17T18:35:22.890Z] [info] App is ready
+[2026-03-17T18:35:23.053Z] [info] Main window created
+[2026-03-17T18:35:23.261Z] [info] IPC get-config called
+[2026-03-17T18:35:23.295Z] [info] IPC get-confusion-matrix called
+[2026-03-17T18:35:23.296Z] [warn] Model file not found when requesting confusion matrix
+[2026-03-17T18:35:31.843Z] [info] IPC train-model called
+[2026-03-17T18:35:31.846Z] [info] Training started
+[2026-03-17T18:35:31.855Z] [error] TypeError: classifier.toJson is not a function
+    at trainModel (C:\Users\acer\Documents\Класифікація звернень\src\model\train.js:63:33)
+    at C:\Users\acer\Documents\Класифікація звернень\main.js:83:31
+    at Session.<anonymous> (node:electron/js2c/browser_init:2:116807)
+    at Session.emit (node:events:508:28)
+[2026-03-17T18:35:31.856Z] [error] train-model error: TypeError: classifier.toJson is not a function
+    at trainModel (C:\Users\acer\Documents\Класифікація звернень\src\model\train.js:63:33)
+    at C:\Users\acer\Documents\Класифікація звернень\main.js:83:31
+    at Session.<anonymous> (node:electron/js2c/browser_init:2:116807)
+    at Session.emit (node:events:508:28)
+[2026-03-17T18:40:49.205Z] [info] App is ready
+[2026-03-17T18:40:49.373Z] [info] Main window created
+[2026-03-17T18:40:49.651Z] [info] IPC get-config called
+[2026-03-17T18:40:49.654Z] [info] IPC get-confusion-matrix called
+[2026-03-17T18:40:49.655Z] [warn] Model file not found when requesting confusion matrix
+[2026-03-17T18:40:55.659Z] [info] IPC train-model called
+[2026-03-17T18:40:55.661Z] [info] Training started
+[2026-03-17T18:40:55.673Z] [error] TypeError: classifier.toJSON is not a function
+    at trainModel (C:\Users\acer\Documents\Класифікація звернень\src\model\train.js:56:33)
+    at C:\Users\acer\Documents\Класифікація звернень\main.js:83:31
+    at Session.<anonymous> (node:electron/js2c/browser_init:2:116807)
+    at Session.emit (node:events:508:28)
+[2026-03-17T18:40:55.674Z] [error] train-model error: TypeError: classifier.toJSON is not a function
+    at trainModel (C:\Users\acer\Documents\Класифікація звернень\src\model\train.js:56:33)
+    at C:\Users\acer\Documents\Класифікація звернень\main.js:83:31
+    at Session.<anonymous> (node:electron/js2c/browser_init:2:116807)
+    at Session.emit (node:events:508:28)
+[2026-03-17T18:47:00.933Z] [info] Training started
+[2026-03-17T18:47:00.954Z] [error] TypeError: classifier.toJSON is not a function
+    at trainModel (C:\Users\acer\Documents\Класифікація звернень\src\model\train.js:58:33)
+    at Object.<anonymous> (C:\Users\acer\Documents\Класифікація звернень\src\model\train.js:86:3)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:174:12)
+    at node:internal/main/run_main_module:28:49
+[2026-03-17T18:49:10.130Z] [info] Training started
+[2026-03-17T18:49:10.158Z] [info] Training finished: {"accuracy":0.39194139194139194,"modelPath":"C:\\Users\\acer\\Documents\\Класифікація звернень\\src\\model\\model.json"}
+[2026-03-17T18:49:10.159Z] [info] Model saved
+[2026-03-17T18:49:21.634Z] [info] App is ready
+[2026-03-17T18:49:21.803Z] [info] Main window created
+[2026-03-17T18:49:22.077Z] [info] IPC get-config called
+[2026-03-17T18:49:22.080Z] [info] IPC get-confusion-matrix called
+[2026-03-17T18:49:32.658Z] [info] IPC train-model called
+[2026-03-17T18:49:32.661Z] [info] Training started
+[2026-03-17T18:49:32.672Z] [info] Training finished: {"accuracy":0.39194139194139194,"modelPath":"C:\\Users\\acer\\Documents\\Класифікація звернень\\src\\model\\model.json"}
+[2026-03-17T18:49:32.672Z] [info] Model saved
+[2026-03-17T18:49:32.673Z] [info] Training finished: {"accuracy":0.39194139194139194,"confusionMatrix":{"технічне":{"технічне":9,"фінансове":0,"інформаційне":81},"фінансове":{"технічне":3,"фінансове":3,"інформаційне":81},"інформаційне":{"технічне":1,"фінансове":0,"інформаційне":95}},"modelPath":"C:\\Users\\acer\\Documents\\Класифікація звернень\\src\\model\\model.json"}
+[2026-03-17T18:49:34.846Z] [info] IPC get-confusion-matrix called
+[2026-03-17T18:49:57.972Z] [info] All windows closed, quitting app
+[2026-03-17T18:50:12.156Z] [info] App is ready
+[2026-03-17T18:50:12.310Z] [info] Main window created
+[2026-03-17T18:50:12.546Z] [info] IPC get-config called
+[2026-03-17T18:50:12.547Z] [info] IPC get-confusion-matrix called
+[2026-03-17T18:50:58.929Z] [info] IPC classify-text called with text length: 18
+[2026-03-17T18:50:58.932Z] [info] Classification result: {"label":"інформаційне","confidence":80,"text":"У мене завис екран"}
+[2026-03-17T18:51:14.135Z] [info] IPC classify-text called with text length: 21
+[2026-03-17T18:51:14.136Z] [info] Classification result: {"label":"інформаційне","confidence":80,"text":"перевести гроші в пдф"}
+[2026-03-17T18:51:16.048Z] [info] IPC classify-text called with text length: 21
+[2026-03-17T18:51:16.050Z] [info] Classification result: {"label":"інформаційне","confidence":80,"text":"перевести гроші в пдф"}
+[2026-03-17T18:51:24.338Z] [info] IPC classify-text called with text length: 14
+[2026-03-17T18:51:24.339Z] [info] Classification result: {"label":"інформаційне","confidence":80,"text":"Зависла кнопка"}
+[2026-03-17T18:51:38.243Z] [info] IPC classify-text called with text length: 17
+[2026-03-17T18:51:38.244Z] [info] Classification result: {"label":"інформаційне","confidence":80,"text":"Як змінити пароль"}
+[2026-03-17T18:51:38.938Z] [info] IPC classify-text called with text length: 17
+[2026-03-17T18:51:38.940Z] [info] Classification result: {"label":"інформаційне","confidence":80,"text":"Як змінити пароль"}
+[2026-03-17T18:51:39.106Z] [info] IPC classify-text called with text length: 17
+[2026-03-17T18:51:39.108Z] [info] Classification result: {"label":"інформаційне","confidence":80,"text":"Як змінити пароль"}
+[2026-03-17T18:51:39.227Z] [info] IPC classify-text called with text length: 17
+[2026-03-17T18:51:39.229Z] [info] Classification result: {"label":"інформаційне","confidence":80,"text":"Як змінити пароль"}
+[2026-03-17T18:51:39.535Z] [info] IPC classify-text called with text length: 17
+[2026-03-17T18:51:39.537Z] [info] Classification result: {"label":"інформаційне","confidence":80,"text":"Як змінити пароль"}
+[2026-03-17T18:51:39.725Z] [info] IPC classify-text called with text length: 17
+[2026-03-17T18:51:39.726Z] [info] Classification result: {"label":"інформаційне","confidence":80,"text":"Як змінити пароль"}
+[2026-03-17T18:51:50.766Z] [info] IPC train-model called
+[2026-03-17T18:51:50.768Z] [info] Training started
+[2026-03-17T18:51:50.780Z] [info] Training finished: {"accuracy":0.39194139194139194,"modelPath":"C:\\Users\\acer\\Documents\\Класифікація звернень\\src\\model\\model.json"}
+[2026-03-17T18:51:50.781Z] [info] Model saved
+[2026-03-17T18:51:50.782Z] [info] Training finished: {"accuracy":0.39194139194139194,"confusionMatrix":{"технічне":{"технічне":9,"фінансове":0,"інформаційне":81},"фінансове":{"технічне":3,"фінансове":3,"інформаційне":81},"інформаційне":{"технічне":1,"фінансове":0,"інформаційне":95}},"modelPath":"C:\\Users\\acer\\Documents\\Класифікація звернень\\src\\model\\model.json"}
+[2026-03-17T18:51:52.112Z] [info] IPC get-confusion-matrix called
+[2026-03-17T18:51:52.859Z] [info] IPC classify-text called with text length: 24
+[2026-03-17T18:51:52.860Z] [info] Classification result: {"label":"інформаційне","confidence":80,"text":"Мені двічі списало гроші"}
+[2026-03-17T18:51:53.826Z] [info] IPC classify-text called with text length: 24
+[2026-03-17T18:51:53.828Z] [info] Classification result: {"label":"інформаційне","confidence":80,"text":"Мені двічі списало гроші"}
+[2026-03-17T18:51:54.008Z] [info] IPC classify-text called with text length: 24
+[2026-03-17T18:51:54.010Z] [info] Classification result: {"label":"інформаційне","confidence":80,"text":"Мені двічі списало гроші"}
+[2026-03-17T18:51:54.153Z] [info] IPC classify-text called with text length: 24
+[2026-03-17T18:51:54.155Z] [info] Classification result: {"label":"інформаційне","confidence":80,"text":"Мені двічі списало гроші"}
+[2026-03-17T18:51:54.321Z] [info] IPC classify-text called with text length: 24
+[2026-03-17T18:51:54.322Z] [info] Classification result: {"label":"інформаційне","confidence":80,"text":"Мені двічі списало гроші"}
+[2026-03-17T18:51:54.839Z] [info] IPC classify-text called with text length: 24
+[2026-03-17T18:51:54.841Z] [info] Classification result: {"label":"інформаційне","confidence":80,"text":"Мені двічі списало гроші"}
+[2026-03-17T18:51:54.989Z] [info] IPC classify-text called with text length: 24
+[2026-03-17T18:51:54.991Z] [info] Classification result: {"label":"інформаційне","confidence":80,"text":"Мені двічі списало гроші"}
+[2026-03-17T18:51:56.391Z] [info] All windows closed, quitting app
+[2026-03-17T18:54:57.204Z] [info] Training started
+[2026-03-17T18:54:57.230Z] [error] undefined
+[2026-03-17T18:55:00.980Z] [info] Training started
+[2026-03-17T18:55:00.984Z] [error] undefined
+[2026-03-17T18:55:14.321Z] [info] Training started
+[2026-03-17T18:55:14.325Z] [error] undefined
+[2026-03-17T18:56:11.474Z] [info] Training started
+[2026-03-17T18:56:11.478Z] [error] undefined
+[2026-03-17T18:57:06.129Z] [info] Training started
+[2026-03-17T18:57:06.133Z] [error] undefined
+[2026-03-17T18:59:35.734Z] [info] Training started
+[2026-03-17T18:59:35.757Z] [error] Error: winkNBTC: vocabulary is too small to learn meaningful classification!
+    at Object.consolidate (C:\Users\acer\Documents\Класифікація звернень\node_modules\wink-naive-bayes-text-classifier\src\wink-naive-bayes-text-classifier.js:409:13)
+    at trainModel (C:\Users\acer\Documents\Класифікація звернень\src\model\train.js:51:16)
+    at Object.<anonymous> (C:\Users\acer\Documents\Класифікація звернень\src\model\train.js:101:3)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:174:12)
+    at node:internal/main/run_main_module:28:49
+[2026-03-17T19:00:20.379Z] [info] Training started
+[2026-03-17T19:00:20.389Z] [error] Error: winkNBTC: vocabulary is too small to learn meaningful classification!
+    at Object.consolidate (C:\Users\acer\Documents\Класифікація звернень\node_modules\wink-naive-bayes-text-classifier\src\wink-naive-bayes-text-classifier.js:409:13)
+    at trainModel (C:\Users\acer\Documents\Класифікація звернень\src\model\train.js:51:16)
+    at Object.<anonymous> (C:\Users\acer\Documents\Класифікація звернень\src\model\train.js:101:3)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:174:12)
+    at node:internal/main/run_main_module:28:49
+[2026-03-17T19:05:57.926Z] [info] Training started
+[2026-03-17T19:05:58.108Z] [info] Training finished: accuracy=1
+[2026-03-17T19:06:21.880Z] [info] App is ready
+[2026-03-17T19:06:22.070Z] [info] Main window created
+[2026-03-17T19:06:22.357Z] [info] IPC get-config called
+[2026-03-17T19:06:22.359Z] [info] IPC get-confusion-matrix called
+[2026-03-17T19:08:37.105Z] [info] Training started
+[2026-03-17T19:08:37.206Z] [info] Training finished: accuracy=1
+[2026-03-17T19:08:37.207Z] [info] Model saved
+[2026-03-17T19:08:44.153Z] [info] App is ready
+[2026-03-17T19:08:44.363Z] [info] Main window created
+[2026-03-17T19:08:44.676Z] [info] IPC get-config called
+[2026-03-17T19:08:44.678Z] [info] IPC get-confusion-matrix called
+[2026-03-17T19:08:55.124Z] [info] IPC classify-text called with text length: 18
+[2026-03-17T19:08:55.151Z] [info] Classification result: {"label":"технічне","confidence":100,"text":"У мене завис екран"}
+[2026-03-17T19:09:34.412Z] [info] IPC classify-text called with text length: 36
+[2026-03-17T19:09:34.444Z] [info] Classification result: {"label":"фінансове","confidence":100,"text":"Мені двічі списало гроші за підписку"}
+[2026-03-17T19:09:45.156Z] [info] IPC classify-text called with text length: 35
+[2026-03-17T19:09:45.182Z] [info] Classification result: {"label":"інформаційне","confidence":100,"text":"Як змінити пароль у своєму акаунті?"}
+[2026-03-17T19:09:50.079Z] [info] IPC train-model called
+[2026-03-17T19:09:50.082Z] [info] Training started
+[2026-03-17T19:09:50.198Z] [info] Training finished: accuracy=1
+[2026-03-17T19:09:50.199Z] [info] Model saved
+[2026-03-17T19:09:50.200Z] [info] Training finished: {"accuracy":1,"confusionMatrix":{"технічне":{"технічне":49,"фінансове":0,"інформаційне":0},"фінансове":{"технічне":0,"фінансове":48,"інформаційне":0},"інформаційне":{"технічне":0,"фінансове":0,"інформаційне":49}},"modelPath":"C:\\Users\\acer\\Documents\\Класифікація звернень\\src\\model\\model.json"}
+[2026-03-17T19:09:51.534Z] [info] IPC get-confusion-matrix called
+[2026-03-17T19:09:55.365Z] [info] IPC save-report called
+[2026-03-17T19:09:59.048Z] [info] Generating report at C:\Users\acer\Documents\classification_report.txt
+[2026-03-17T19:09:59.050Z] [info] Report saved to C:\Users\acer\Documents\classification_report.txt
+[2026-03-17T19:10:40.996Z] [info] IPC classify-text called with text length: 51
+[2026-03-17T19:10:41.027Z] [info] Classification result: {"label":"фінансове","confidence":100,"text":"Не можу оплатити рахунок, бо сайт не відкривається."}
+[2026-03-17T19:10:44.933Z] [info] IPC save-report called
+[2026-03-17T19:10:46.998Z] [info] User cancelled report saving
+[2026-03-17T19:36:20.410Z] [info] App is ready
+[2026-03-17T19:36:20.591Z] [info] Main window created
+[2026-03-17T19:36:20.933Z] [info] IPC get-config called
+[2026-03-17T19:36:20.935Z] [info] IPC get-confusion-matrix called
+[2026-03-17T19:36:36.643Z] [info] IPC classify-text called with text length: 20
+[2026-03-17T19:36:36.689Z] [info] Classification result: {"label":"технічне","confidence":100,"text":"У мене залагав екран"}
+[2026-03-17T19:36:51.810Z] [info] IPC save-report called
+[2026-03-17T19:36:58.047Z] [info] User cancelled report saving
+[2026-03-17T19:36:58.464Z] [info] All windows closed, quitting app

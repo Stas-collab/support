@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "paths": {
+    "dataset": "src/data/dataset.json",
+    "model": "src/model/model.json",
+    "log": "app.log",
+    "reportDir": "reports"
+  },
+  "model": {
+    "trainTestSplit": 0.8,
+    "language": "en",
+    "classes": ["технічне", "фінансове", "інформаційне"]
+  },
+  "ui": {
+    "accentColor": "#007bff",
+    "backgroundColor": "#f5f5f5"
+  }
+}
