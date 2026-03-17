@@ -226,3 +226,12 @@
 [2026-03-17T19:36:51.810Z] [info] IPC save-report called
 [2026-03-17T19:36:58.047Z] [info] User cancelled report saving
 [2026-03-17T19:36:58.464Z] [info] All windows closed, quitting app
+[2026-03-17T19:51:52.348Z] [info] App is ready
+[2026-03-17T19:51:52.505Z] [info] Main window created
+[2026-03-17T19:51:52.806Z] [info] IPC get-config called
+[2026-03-17T19:51:52.809Z] [info] IPC get-confusion-matrix called
+[2026-03-17T19:52:06.522Z] [info] IPC classify-text called with text length: 13
+[2026-03-17T19:52:06.566Z] [info] Classification result: {"label":"технічне","confidence":100,"text":"залагав екран"}
+[2026-03-17T19:52:16.513Z] [info] IPC classify-text called with text length: 11
+[2026-03-17T19:52:16.535Z] [info] Classification result: {"label":"інформаційне","confidence":100,"text":"Як оплатити"}
+[2026-03-17T19:52:18.079Z] [info] All windows closed, quitting app
