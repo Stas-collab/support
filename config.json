@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "paths": {
     "dataset": "src/data/dataset.json",
     "model": "src/model/model.json",

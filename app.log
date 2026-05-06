@@ -235,3 +235,71 @@
 [2026-03-17T19:52:16.513Z] [info] IPC classify-text called with text length: 11
 [2026-03-17T19:52:16.535Z] [info] Classification result: {"label":"інформаційне","confidence":100,"text":"Як оплатити"}
 [2026-03-17T19:52:18.079Z] [info] All windows closed, quitting app
+[2026-03-18T06:18:30.672Z] [info] App is ready
+[2026-03-18T06:18:30.858Z] [info] Main window created
+[2026-03-18T06:18:31.208Z] [info] IPC get-config called
+[2026-03-18T06:18:31.266Z] [info] IPC get-confusion-matrix called
+[2026-03-18T06:18:52.270Z] [info] IPC classify-text called with text length: 20
+[2026-03-18T06:18:52.308Z] [info] Classification result: {"label":"технічне","confidence":100,"text":"У мене залагав екран"}
+[2026-03-18T06:19:20.399Z] [info] IPC classify-text called with text length: 17
+[2026-03-18T06:19:20.429Z] [info] Classification result: {"label":"інформаційне","confidence":100,"text":"Як відправити pdf"}
+[2026-03-18T06:19:22.270Z] [info] IPC save-report called
+[2026-03-18T06:19:35.650Z] [info] User cancelled report saving
+[2026-03-18T06:19:53.162Z] [info] IPC train-model called
+[2026-03-18T06:19:53.206Z] [info] Training started
+[2026-03-18T06:19:53.316Z] [info] Training finished: accuracy=1
+[2026-03-18T06:19:53.316Z] [info] Model saved
+[2026-03-18T06:19:53.317Z] [info] Training finished: {"accuracy":1,"confusionMatrix":{"технічне":{"технічне":49,"фінансове":0,"інформаційне":0},"фінансове":{"технічне":0,"фінансове":48,"інформаційне":0},"інформаційне":{"технічне":0,"фінансове":0,"інформаційне":49}},"modelPath":"C:\\Users\\acer\\Documents\\Класифікація звернень\\src\\model\\model.json"}
+[2026-03-18T06:19:56.672Z] [info] IPC get-confusion-matrix called
+[2026-03-18T06:20:22.814Z] [info] All windows closed, quitting app
+[2026-04-28T13:03:46.880Z] [info] App is ready
+[2026-04-28T13:03:47.027Z] [info] Main window created
+[2026-04-28T13:03:47.410Z] [info] IPC get-config called
+[2026-04-28T13:03:47.478Z] [info] IPC get-confusion-matrix called
+[2026-04-28T13:06:49.542Z] [info] IPC classify-text called with text length: 18
+[2026-04-28T13:06:49.590Z] [info] Classification result: {"label":"технічне","confidence":100,"text":"У мене завис екран"}
+[2026-04-28T13:07:10.750Z] [info] IPC train-model called
+[2026-04-28T13:07:10.753Z] [info] Training started
+[2026-04-28T13:07:11.257Z] [info] Training finished: accuracy=1
+[2026-04-28T13:07:11.261Z] [info] Model saved
+[2026-04-28T13:07:11.268Z] [info] Training finished: {"accuracy":1,"confusionMatrix":{"технічне":{"технічне":49,"фінансове":0,"інформаційне":0},"фінансове":{"технічне":0,"фінансове":48,"інформаційне":0},"інформаційне":{"технічне":0,"фінансове":0,"інформаційне":49}},"modelPath":"C:\\Users\\acer\\Documents\\Класифікація звернень\\src\\model\\model.json"}
+[2026-04-28T13:07:39.332Z] [info] IPC get-confusion-matrix called
+[2026-04-28T13:09:32.725Z] [info] IPC classify-text called with text length: 22
+[2026-04-28T13:09:32.765Z] [info] Classification result: {"label":"технічне","confidence":100,"text":"Не працює кнопка входу"}
+[2026-04-28T13:09:48.767Z] [info] IPC classify-text called with text length: 24
+[2026-04-28T13:09:48.810Z] [info] Classification result: {"label":"фінансове","confidence":100,"text":"Мені двічі списало гроші"}
+[2026-04-28T13:10:05.307Z] [info] IPC classify-text called with text length: 17
+[2026-04-28T13:10:05.345Z] [info] Classification result: {"label":"інформаційне","confidence":100,"text":"Як змінити пароль"}
+[2026-04-28T13:15:49.172Z] [info] All windows closed, quitting app
+[2026-05-06T18:01:37.082Z] [info] Generating JSON report at C:\Users\acer\Documents\Класифікація звернень\tests\test-report.json
+[2026-05-06T18:01:37.086Z] [info] JSON report saved to C:\Users\acer\Documents\Класифікація звернень\tests\test-report.json
+[2026-05-06T18:01:50.066Z] [info] App is ready
+[2026-05-06T18:01:50.231Z] [info] Main window created
+[2026-05-06T18:01:50.694Z] [info] IPC get-config called
+[2026-05-06T18:01:50.696Z] [info] IPC get-confusion-matrix called
+[2026-05-06T18:01:51.198Z] [info] Generating JSON report at C:\Users\acer\Documents\Класифікація звернень\tests\test-report.json
+[2026-05-06T18:01:51.202Z] [info] JSON report saved to C:\Users\acer\Documents\Класифікація звернень\tests\test-report.json
+[2026-05-06T18:02:00.927Z] [info] IPC train-model called
+[2026-05-06T18:02:00.935Z] [info] Training started
+[2026-05-06T18:02:01.042Z] [info] Training finished: accuracy=1
+[2026-05-06T18:02:01.043Z] [info] Model saved
+[2026-05-06T18:02:01.044Z] [info] Training finished: {"accuracy":1,"confusionMatrix":{"технічне":{"технічне":49,"фінансове":0,"інформаційне":0},"фінансове":{"технічне":0,"фінансове":48,"інформаційне":0},"інформаційне":{"технічне":0,"фінансове":0,"інформаційне":49}},"modelPath":"C:\\Users\\acer\\Documents\\Класифікація звернень\\src\\model\\model.json"}
+[2026-05-06T18:02:02.263Z] [info] IPC get-confusion-matrix called
+[2026-05-06T18:02:03.840Z] [info] Generating JSON report at C:\Users\acer\Documents\Класифікація звернень\tests\test-report.json
+[2026-05-06T18:02:03.844Z] [info] JSON report saved to C:\Users\acer\Documents\Класифікація звернень\tests\test-report.json
+[2026-05-06T18:02:06.804Z] [info] All windows closed, quitting app
+[2026-05-06T18:02:10.278Z] [info] App is ready
+[2026-05-06T18:02:10.364Z] [info] Main window created
+[2026-05-06T18:02:10.543Z] [info] IPC get-config called
+[2026-05-06T18:02:10.545Z] [info] IPC get-confusion-matrix called
+[2026-05-06T18:02:25.408Z] [info] IPC classify-text called with text length: 20
+[2026-05-06T18:02:25.438Z] [info] Classification result: {"label":"технічне","confidence":100,"text":"У мене залагав екран"}
+[2026-05-06T18:02:27.547Z] [info] IPC save-report-json called
+[2026-05-06T18:02:42.284Z] [info] All windows closed, quitting app
+[2026-05-06T19:01:27.063Z] [info] Generating JSON report at C:\Users\acer\Documents\Класифікація звернень\tests\test-report.json
+[2026-05-06T19:01:27.070Z] [info] JSON report saved to C:\Users\acer\Documents\Класифікація звернень\tests\test-report.json
+[2026-05-06T19:02:39.715Z] [info] App is ready
+[2026-05-06T19:02:39.954Z] [info] Main window created
+[2026-05-06T19:02:40.160Z] [info] IPC get-config called
+[2026-05-06T19:02:40.166Z] [info] IPC get-confusion-matrix called
+[2026-05-06T19:03:05.208Z] [info] All windows closed, quitting app

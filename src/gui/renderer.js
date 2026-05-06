@@ -93,6 +93,32 @@ window.addEventListener("DOMContentLoaded", async () => {
     }
   }
 
+  const saveReportJsonBtn = document.getElementById("saveReportJsonBtn");
+
+  saveReportJsonBtn.addEventListener("click", async () => {
+    try {
+      if (!lastClassificationResult) {
+        alert("Спочатку виконайте класифікацію, щоб зберегти звіт.");
+        return;
+      }
+
+      const response = await ipcRenderer.invoke("save-report-json", {
+        classificationResult: lastClassificationResult,
+        accuracy: lastAccuracy || 0,
+      });
+
+      if (response.cancelled) return;
+
+      if (response.error) {
+        alert(`Помилка збереження звіту: ${response.error}`);
+        return;
+      }
+
+      alert(`JSON звіт збережено: ${response.filePath}`);
+    } catch (error) {
+      alert("Сталася помилка при збереженні JSON звіту. Перевірте логи.");
+    }
+  });
   // Початкове завантаження confusion matrix (якщо модель вже є)
   updateConfusionMatrix();
 

@@ -8,7 +8,7 @@ const { app, BrowserWindow, ipcMain, dialog } = require("electron");
 const config = require("./config.json");
 const logger = require("./src/utils/logger");
 const { classifyText } = require("./src/model/predict");
-const { generateReport } = require("./src/utils/report");
+const { generateReport, generateJsonReport } = require("./src/utils/report");
 
 // Створення головного вікна
 function createWindow() {
@@ -55,6 +55,33 @@ ipcMain.handle("get-config", async () => {
   } catch (error) {
     logger.error(`get-config error: ${error.stack}`);
     return { error: "Failed to load configuration." };
+  }
+});
+
+ipcMain.handle("save-report-json", async (event, payload) => {
+  try {
+    logger.info("IPC save-report-json called");
+    const { classificationResult, accuracy } = payload;
+
+    const { filePath } = await dialog.showSaveDialog({
+      title: "Save JSON report",
+      defaultPath: path.join(
+        app.getPath("documents"),
+        "classification_report.json",
+      ),
+      filters: [{ name: "JSON Files", extensions: ["json"] }],
+    });
+
+    if (!filePath) {
+      return { cancelled: true };
+    }
+
+    await generateJsonReport(filePath, classificationResult, accuracy);
+    logger.info(`JSON report saved to ${filePath}`);
+    return { success: true, filePath };
+  } catch (error) {
+    logger.error(`save-report-json error: ${error.stack}`);
+    return { error: "Failed to save JSON report." };
   }
 });
 

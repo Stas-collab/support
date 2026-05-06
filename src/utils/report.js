@@ -43,6 +43,37 @@ async function generateReport(filePath, classificationResult, accuracy) {
   }
 }
 
+async function generateJsonReport(filePath, classificationResult, accuracy) {
+  try {
+    logger.info(`Generating JSON report at ${filePath}`);
+
+    const report = {
+      appVersion: config.version,
+      generatedAt: new Date().toISOString(),
+      lastClassification: {
+        text: classificationResult.text,
+        predictedCategory: classificationResult.label,
+        confidence: parseFloat(classificationResult.confidence.toFixed(2)),
+      },
+      model: {
+        accuracy: parseFloat((accuracy * 100).toFixed(2)),
+      },
+    };
+
+    const dir = path.dirname(filePath);
+    if (!fs.existsSync(dir)) {
+      fs.mkdirSync(dir, { recursive: true });
+    }
+
+    fs.writeFileSync(filePath, JSON.stringify(report, null, 2), "utf8");
+    logger.info(`JSON report saved to ${filePath}`);
+  } catch (error) {
+    logger.error(`generateJsonReport error: ${error.stack}`);
+    throw error;
+  }
+}
+
 module.exports = {
   generateReport,
+  generateJsonReport,
 };
